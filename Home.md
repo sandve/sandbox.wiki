@@ -11,6 +11,6 @@ We strive to make all parts of the project development open and transparent, so 
 - For an even broader viewpoint, please consult the description of the [DHIS2 for Climate & Health](https://dhis2.org/climate/) project for strengthening climate-resilient health systems.
 - To understand where CHAP is going, please consult (and get involved with) our fully open [development plans](https://github.com/orgs/sandvelab/projects/2/views/1) for the weeks ahead, our [roadmap ahead](roadmap ahead) or join our **_announcements newsletter._**
 - Please join the discussion in the _**CHAP community of practice**_.
-- If you are into academic research, we also share openly several more or less developed [manuscript ideas](manuscript ideas) that we invite you to join.
+- If you are into academic research, we also share openly several more or less developed [manuscript ideas](manuscripts) that we invite you to join.
 
 Please get an overview and find the information of your interest below, or jump straight to our portals with relevant information specifically for [funders](funders), [software/model developers](developers), [country implementers](implementers).
