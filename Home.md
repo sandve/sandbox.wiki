@@ -7,4 +7,4 @@ Are you a [funder](funder) maybe go to the DHIS2 page instead?
 
 Are you a [developer](developer)?
 
-Are you interested in [climate and health for your country](climate and health for your country)?
+Are you interested in climate and health for your [country](country)?
