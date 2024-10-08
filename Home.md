@@ -1,6 +1,6 @@
 # Welcome to CHAP!
 
-CHAP (Climate Health Analytics Platform) is a collaborative and open platform for harmonizing climate and health data, as well as importing, training, tuning, assessing, and sharing predictive models for climate-informed disease forecasting. It includes streamlined integration with the [DHIS2](https://dhis2.org/) system for accessing health data and disseminating forecasts, but is also fully functional as a stand-alone platform. 
+CHAP (Climate Health Analytics Platform) is a collaborative and open platform for harmonizing climate and health data, as well as importing, training, tuning, assessing, and sharing predictive models for climate-informed disease forecasting. It includes streamlined integration with the [DHIS2](https://dhis2.org/) system for accessing health data and disseminating forecasts, but is also fully functional as a stand-alone platform. Please get an overview and find the information of your interest below, or jump straight to our portals with relevant information specifically for [funders](funders), [software/model developers](developers), [country implementers](implementers).
 
 CHAP was initiated and is coordinated by the [HISP](https://www.mn.uio.no/hisp/english/about/index.html) network, but is organised as a collaborative project where we invite contributions by everyone interested in joint development of data processing, machine learning and software to advance the field of climate and health analytics.
 
@@ -12,5 +12,3 @@ We strive to make all parts of the project development open and transparent, so 
 - To understand where CHAP is going, please consult (and get involved with) our fully open [development plans](https://github.com/orgs/sandvelab/projects/2/views/1) for the weeks ahead, our [roadmap ahead](roadmap ahead) or join our **_announcements newsletter._**
 - Please join the discussion in the _**CHAP community of practice**_.
 - If you are into academic research, we also share openly several more or less developed [manuscript ideas](manuscripts) that we invite you to join.
-
-Please get an overview and find the information of your interest below, or jump straight to our portals with relevant information specifically for [funders](funders), [software/model developers](developers), [country implementers](implementers).
