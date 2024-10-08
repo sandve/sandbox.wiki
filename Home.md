@@ -12,10 +12,14 @@ Links to:
  * CHAP-core at sphinx
  * Predictions app
  * Climate app
- * Server devops integration with DHIS2
+ * Server devops integration with DHIS2 
+   - Including demo video
 
 Internal:
-- 
+- NREC
+- Further manuscripts
+- Literature collecitons
+- Internal notes
 
 https://github.com/orgs/sandvelab/projects/2/views/4
 
