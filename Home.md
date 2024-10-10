@@ -11,6 +11,6 @@ We strive to make all parts of the project development open and transparent, so 
 - To integrate with the DHIS2 system, we also have a [Climate App](https://dhis2.org/climate/climate-data-app/) and a [Predictions App](https://github.com/dhis2/prediction-app), as well as a [DevOps guide](DevOps) to CHAP integration with DHIS2. 
 - Please consult the [motivations for CHAP](motivations) to better understand the motivations, ambitions and current features of CHAP.
 - For an even broader viewpoint, please consult the description of the [DHIS2 for Climate & Health](https://dhis2.org/climate/) project for strengthening climate-resilient health systems.
-- To understand where CHAP is going, please consult (and get involved with) our fully open [development plans](https://github.com/orgs/sandvelab/projects/2/views/1) for the weeks ahead, our [roadmap ahead](roadmap ahead) or join our **_announcements newsletter._**
-- Please join the discussion in the _**CHAP community of practice**_.
+- To understand where CHAP is going, please consult (and get involved with) our fully open [development plans](https://github.com/orgs/sandvelab/projects/2/views/1) for the weeks ahead, our [roadmap ahead](roadmap ahead) or join our [announcements newsletter](https://sympa.uio.no/hisp.uio.no/subscribe/chap-updates).
+- Please join the discussion in the [CHAP community of practice](https://community.dhis2.org/c/development/chap/84).
 - If you are into academic research, we also share openly several more or less developed [manuscript ideas](manuscripts) that we invite you to join.
